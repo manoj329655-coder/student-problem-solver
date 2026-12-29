@@ -1,0 +1,150 @@
+
+.authority-page {
+  min-height: 100vh;
+  background: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+.authority-navbar {
+  background: white;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.authority-navbar h2 {
+  color: #2563eb;
+}
+
+.authority-navbar span {
+  color: #64748b;
+  font-weight: bold;
+}
+
+.authority-content {
+  padding: 45px 7%;
+}
+
+.authority-content h1 {
+  color: #172554;
+  font-size: 32px;
+}
+
+.authority-content > p {
+  color: #64748b;
+  margin-top: 12px;
+}
+
+.authority-selector {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 350px;
+}
+
+.authority-selector label,
+.authority-complaint label {
+  font-weight: bold;
+  color: #334155;
+}
+
+.authority-selector select,
+.authority-complaint select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: white;
+  font-size: 15px;
+}
+
+.authority-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.authority-stat {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.authority-stat h3 {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.authority-stat h2 {
+  color: #2563eb;
+  font-size: 32px;
+  margin-top: 15px;
+}
+
+.authority-complaints {
+  margin-top: 40px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.authority-complaints > h2 {
+  color: #172554;
+  margin-bottom: 25px;
+}
+
+.no-complaints {
+  text-align: center;
+  padding: 40px 10px;
+  color: #64748b;
+}
+
+.authority-complaint {
+  padding: 22px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.authority-complaint h3 {
+  color: #1e40af;
+  margin-bottom: 15px;
+}
+
+.authority-complaint p {
+  color: #475569;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.authority-complaint label {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.authority-complaint select {
+  width: 100%;
+  max-width: 300px;
+}
+
+@media (max-width: 700px) {
+  .authority-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .authority-content {
+    padding: 30px 20px;
+  }
+
+  .authority-navbar {
+    padding: 20px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}
